@@ -1,0 +1,62 @@
+{
+    "name": "torimee/torimee-woocommerce",
+    "description": "Torimee payment gateway for WooCommerce.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Torimee",
+            "email": "integrations@torimee.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "Torimee\\WooCommerce\\": "app/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Torimee\\WooCommerce\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "lint": "phpcs",
+        "lint:fix": "phpcbf",
+        "analyse": "phpstan analyse --memory-limit=1G",
+        "test:unit": "pest",
+        "test:integration": "pest -c phpunit-integration.xml.dist",
+        "test": [
+            "@test:unit",
+            "@test:integration"
+        ]
+    },
+    "config": {
+        "platform": {
+            "php": "8.3"
+        },
+        "sort-packages": true,
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "pestphp/pest-plugin": true
+        }
+    },
+    "require-dev": {
+        "brain/monkey": "^2.7",
+        "mockery/mockery": "^1.6",
+        "pestphp/pest": "^4.0",
+        "php-stubs/woocommerce-stubs": "^11.2",
+        "php-stubs/wp-cli-stubs": "^2.12",
+        "phpcompatibility/php-compatibility": "^10.0@alpha",
+        "phpcompatibility/phpcompatibility-paragonie": "^2.0@alpha",
+        "phpcompatibility/phpcompatibility-wp": "^3.0@alpha",
+        "phpstan/phpstan": "^2.3",
+        "squizlabs/php_codesniffer": "^3.13",
+        "szepeviktor/phpstan-wordpress": "^2.0",
+        "wp-coding-standards/wpcs": "^3.4",
+        "wp-phpunit/wp-phpunit": "^7.1",
+        "yoast/phpunit-polyfills": "^4.0"
+    }
+}

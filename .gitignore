@@ -1,0 +1,14 @@
+.DS_Store
+/vendor
+/node_modules
+/assets/build
+/dist
+/.env
+/docker/ssl/*
+!/docker/ssl/.gitkeep
+/.phpunit.cache
+/.phpunit.result.cache
+/.claude
+/.idea
+/.vscode
+/.zed

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+<title>Torimee favicon — light</title>
+<rect width="120" height="120" rx="28" fill="#F2603F"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(60 60) scale(0.84) translate(-52 -58)">
+<path d="M46 44C62 44 64 30 82 30" stroke="#1E2235" stroke-width="14"/>
+<path d="M46 44C62 44 64 58 82 58" stroke="#1E2235" stroke-width="14"/>
+<path d="M46 16V76Q46 100 70 100H78" stroke="#FFFFFF" stroke-width="18"/>
+<path d="M22 44H46" stroke="#FFFFFF" stroke-width="18"/>
+</g>
+</svg>
