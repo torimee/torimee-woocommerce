@@ -9,7 +9,8 @@ namespace Torimee\WooCommerce\Api;
  */
 final class ShopDomain
 {
-    private const string PATTERN = '/^(?=.{1,253}$)([a-z0-9-]{1,63}\.)+[a-z0-9-]{2,63}$/';
+    /** A host name with a dot, or localhost (Shop::DOMAIN_PATTERN in Torimee): test accounts often serve local shops. */
+    private const string PATTERN = '/^(localhost|(?=.{1,253}$)([a-z0-9-]{1,63}\.)+[a-z0-9-]{2,63})$/';
 
     /**
      * Lowercase host without scheme, port, path or trailing dot; IDN as punycode. Null when it is not a host name.

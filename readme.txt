@@ -2,7 +2,7 @@
 Contributors: torimee
 Tags: woocommerce, payments, payment gateway, checkout
 Requires at least: 6.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.3
 Stable tag: 0.1.0
 License: GPLv2 or later
@@ -30,7 +30,8 @@ The plugin never handles card data — the customer is redirected to the Torimee
 
 This plugin connects to the Torimee API (https://api.torimee.com) to create payments and refunds and to check payment status. Order data needed for the payment is sent when the customer places an order: order number, amount, currency, cart items, customer name, email, country, language and IP address. The customer is redirected to the Torimee hosted checkout (https://pay.torimee.com).
 
-Terms of service and privacy policy: https://torimee.com
+* Terms of service (in Polish): https://torimee.com/regulamin/
+* Privacy policy (in Polish): https://torimee.com/polityka-prywatnosci/
 
 == Source code ==
 
